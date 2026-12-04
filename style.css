@@ -1,0 +1,10 @@
+@charset "UTF-8";
+/* 태그도 계층구조대로 적어주어야함 */
+h1{
+    margin:0;
+    padding: 0;
+    color: red;
+    font-size: 30px;
+    background: orange;
+}
+
