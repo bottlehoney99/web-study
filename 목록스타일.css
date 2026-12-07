@@ -1,0 +1,13 @@
+@charset "UTF-8";
+
+ul{
+    list-style:none;
+}
+li:before{
+    content:'a'
+}
+
+ol.menu{
+    list-style: decimal-leading-zero;
+    list-style: decimal-leading-zero;
+}
